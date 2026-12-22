@@ -769,7 +769,7 @@ dash.calc('tafsir', {
       const left = (2027 - ly) * 12 + (12 - lm), need = w.tg / w.v - 1, ann = left > 0 ? Math.pow(w.tg / w.v, 12 / left) - 1 : null;
       s.push('Menutup selisih pada ' + RO[w.k] + ' membutuhkan kenaikan ' + pf(need, 2) + ' hingga Des-2027' + (ann != null ? ', setara ' + pf(ann, 2) + ' per tahun' : '') + (w.ytd != null ? (w.k === 'R_02' ? ', padahal sejak Des-' + (ly - 1) + ' rasio ' + arah(w.ytd) + ' ' + nf(Math.abs(w.ytd) * 100, 2) + ' poin persentase.' : ', padahal sejak Des-' + (ly - 1) + ' indikator ini ' + arah(w.ytd) + ' ' + P2(w.ytd) + '.') : '.'));
       const kritis = low.filter(i => i.pct < 0.5).length;
-      s.push('Sisa waktu ' + left + ' bulan; ' + (kritis ? kritis + ' indikator berstatus kritis (di bawah 50% target).' : 'tidak ada indikator di bawah 50% target.'));
+      s.push('Sisa waktu ' + left + ' bulan; ' + (kritis ? kritis + ' indikator berstatus kritis (di bawah 50% target).'));
     }
     say(el, s);
   }));
